@@ -10,8 +10,21 @@ Um espaço de prática para explorar funcionalidades do Claude Code, incluindo:
 - Abrir Pull Requests
 - Colaborar com IA no desenvolvimento
 
+## Tecnologias
+
+- [Claude Code](https://claude.ai) — assistente de IA para desenvolvimento
+- [GitHub CLI](https://cli.github.com) — gerenciamento de repositórios pelo terminal
+- Git — controle de versão
+
 ## Como começar
 
-1. Clone este repositório
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/Essendyoficial/meu-primeiro-projeto.git
+   ```
 2. Abra com o Claude Code
 3. Comece a explorar!
+
+## Licença
+
+MIT
